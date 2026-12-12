@@ -1,0 +1,6 @@
+# Never publish: source CVs, private notes, original full-size photo
+*.pdf
+private/
+assets/polly-zhang-portrait.png
+.DS_Store
+.env*
